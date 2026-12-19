@@ -325,7 +325,9 @@ const UBST_CHAPTERS = [
   { id: 7, title: "Unternehmenseinkommen: ESt und KSt",         accent: "#1098ad", group: "Unternehmens- und Kapitaleinkommen" },
   { id: 8, title: "Unternehmenseinkommen: Gewerbesteuer",       accent: "#1c7ed6", group: "Unternehmens- und Kapitaleinkommen" },
   { id: 9, title: "Unternehmenseinkommen: Rechtsformvergleich", accent: "#4263eb", group: "Unternehmens- und Kapitaleinkommen" },
-  { id: 10, title: "Kapitaleinkünfte: Zinsen und Dividenden",   accent: "#5f3dc4", group: "Unternehmens- und Kapitaleinkommen" }
+  { id: 10, title: "Kapitaleinkünfte: Zinsen und Dividenden",   accent: "#5f3dc4", group: "Unternehmens- und Kapitaleinkommen" },
+  { id: 11, title: "Besteuerung der Altersvorsorge",               accent: "#e8590c", group: "Altersvorsorge und Arbeitseinkommen" },
+  { id: 12, title: "Besteuerung und Verbeitragung von Arbeitseinkommen", accent: "#c2255c", group: "Altersvorsorge und Arbeitseinkommen" }
 ];
 const UBST_TOPICS = [].concat(
   UBST_CHAPTER1_TOPICS,
@@ -337,7 +339,9 @@ const UBST_TOPICS = [].concat(
   UBST_CHAPTER7_TOPICS,
   UBST_CHAPTER8_TOPICS,
   UBST_CHAPTER9_TOPICS,
-  UBST_CHAPTER10_TOPICS
+  UBST_CHAPTER10_TOPICS,
+  UBST_CHAPTER11_TOPICS,
+  UBST_CHAPTER12_TOPICS
 );
 
 const SUBJECTS = [
